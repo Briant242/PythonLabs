@@ -23,3 +23,20 @@
 #     print("Go catch a flight to the beach!")
 # else:
 #     print("Please input a number!")
+
+# Exercise 4
+# userBag = int(input("Input your luggage weight:"))
+# destinationType = input("Input your destination (Domestic/International):").lower()
+
+# totalPrice = 0
+
+# if userBag <= 18 and destinationType == "domestic":
+#     totalPrice += 325
+# elif userBag > 18 and destinationType == "domestic":
+#     totalPrice += 375
+# elif userBag <= 18 and destinationType == "international":
+#     totalPrice += 775
+# elif userBag > 18 and destinationType == "international":
+#     totalPrice += 825
+
+# print(totalPrice)
